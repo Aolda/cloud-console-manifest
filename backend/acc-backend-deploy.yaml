@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: acc-backend
-          image: aolda/acc_backend:40ed5090
+          image: docker.io/aolda/acc_backend:347b796e
           ports:
             - containerPort: 8080
           envFrom:
