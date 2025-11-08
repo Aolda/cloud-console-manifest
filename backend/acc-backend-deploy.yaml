@@ -18,6 +18,9 @@ spec:
           image: aolda/acc_backend:40ed5090
           ports:
             - containerPort: 8080
+          envFrom:
+            - secretRef:
+                name: acc-backend-secret
           resources:
             requests:
               cpu: "200m"

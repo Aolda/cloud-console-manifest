@@ -1,0 +1,10 @@
+# 환경 변수 파일 (민감한 정보 포함)
+backend/env-config.env
+**/env-config.env
+*.env
+
+# Kubernetes Secrets
+**/secrets/
+**/*secret*.yaml
+**/*secret*.env
+
